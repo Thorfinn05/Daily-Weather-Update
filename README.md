@@ -6,17 +6,17 @@ This repository automatically updates every 2 hours with current weather informa
 
 **Location:** Kolkata, West Bengal, India
 
-**Temperature:** 22.5°C  
-**Feels Like:** 25.9°C  
-**Condition:** Overcast  
-**Humidity:** 96%  
-**Wind Speed:** 9.8 km/h  
-**Wind Direction:** SSW (193°)  
-**Cloud Cover:** 88%  
-**Precipitation:** 0.0 mm  
+**Temperature:** 24.3°C  
+**Feels Like:** 27.7°C  
+**Condition:** Light drizzle  
+**Humidity:** 82%  
+**Wind Speed:** 6.9 km/h  
+**Wind Direction:** E (85°)  
+**Cloud Cover:** 56%  
+**Precipitation:** 0.03 mm  
 
-**Last Updated:** 2026-12-12 23:33:36 UTC  
-**Update #:** 1797118416
+**Last Updated:** 2026-12-13 11:01:05 UTC  
+**Update #:** 1797159665
 
 
 ---
